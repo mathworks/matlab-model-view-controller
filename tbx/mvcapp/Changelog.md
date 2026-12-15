@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 1.2.4
+
+* Corrected the toolbox package ID to `9269472c-ec21-44be-b4ae-4da31bbb852c`
+
 ## Version 1.2.3
 
 * Converted the MATLAB project and toolbox configuration to TOML

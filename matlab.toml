@@ -18,8 +18,8 @@ Test = [
 
 [[package]]
 name = "Develop_MATLAB_Model_View_Controller_Apps"
-version = "1.2.3"
-id = "977e0ba5-1331-4844-983e-aa6d19f029a9"
+version = "1.2.4"
+id = "9269472c-ec21-44be-b4ae-4da31bbb852c"
 display-name = "Develop MATLAB Model-View-Controller Apps"
 description = "This example comprises a small application built using the MVC software architecture pattern, together with its associated tests. You can inspect the source code and modify it to suit your own application needs. The toolbox contains the code and examples for the technical article 'Developing MATLAB Apps Using the Model-View-Controller Pattern'."
 summary = "Developing MATLAB Apps Using the Model-View-Controller Pattern"
