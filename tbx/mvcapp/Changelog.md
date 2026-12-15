@@ -1,5 +1,12 @@
 # Release notes
 
+## Version 1.2.3
+
+* Converted the MATLAB project and toolbox configuration to TOML
+* Updated the build file to use native toolbox packaging and impacted tests
+* Renamed the toolbox to Develop MATLAB Model-View-Controller Apps
+* Updated installation instructions and CI for the TOML project
+
 ## Version 1.2.2
 
 * Added support for `code font` in release notes

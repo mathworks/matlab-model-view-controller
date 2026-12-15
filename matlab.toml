@@ -1,0 +1,43 @@
+name = "Develop MATLAB Model-View-Controller Apps"
+
+[folders]
+path = [
+    "tbx",
+    "tbx/mvcapp",
+    "tbx/mvcapp/icons",
+    "tests",
+]
+test = [
+    "tests",
+]
+
+[project.labels.Classification]
+Test = [
+    "tests/*.m",
+]
+
+[[package]]
+name = "Develop_MATLAB_Model_View_Controller_Apps"
+version = "1.2.3"
+id = "977e0ba5-1331-4844-983e-aa6d19f029a9"
+display-name = "Develop MATLAB Model-View-Controller Apps"
+description = "This example comprises a small application built using the MVC software architecture pattern, together with its associated tests. You can inspect the source code and modify it to suit your own application needs. The toolbox contains the code and examples for the technical article 'Developing MATLAB Apps Using the Model-View-Controller Pattern'."
+summary = "Developing MATLAB Apps Using the Model-View-Controller Pattern"
+output-file-name = "Develop_MATLAB_Model_View_Controller_Apps.mltbx"
+output-folder = "./releases"
+use-license-bsd = true
+release-compatibility = ">=24.2.*"
+supported-platforms = [
+    "windows",
+    "linux",
+    "macos",
+    "matlabonline",
+]
+product-dependencies = [
+    "MATLAB",
+]
+package-root = "./tbx"
+provider.name = "Ken Deeley, Laura Dempsey"
+provider.email = "kdeeley@mathworks.com; ldempsey@mathworks.com"
+provider.organization = "MathWorks"
+provider.url = "https://github.com/mathworks/matlab-model-view-controller"
